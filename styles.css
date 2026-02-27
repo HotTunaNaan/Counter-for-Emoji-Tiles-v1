@@ -1,0 +1,67 @@
+body {
+  font-family: "Comic Relief", system-ui;
+  margin: 0;
+  display: flex;
+  justify-content: center;  
+  align-items: center;         
+}
+
+#main-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#player-columns {
+  display: flex;
+  gap: 30px;
+}
+
+.button-columns {
+  display: flex;
+  gap: 20px;
+}
+
+.positive-buttons,
+.negative-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.player {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#switch-button {
+    margin-top: 20px;
+}
+
+p {
+    margin-bottom: 0px;
+}
+
+#step-field {
+    width: 60px;
+}
+
+.count-field {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.swap-animation {
+    transform: scale(1.08);
+    opacity: 0.6;
+}
+
+button {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.button-disappear {
+    opacity: 0;
+    transform: scale(0.5);
+}
